@@ -1,7 +1,14 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Minus, Plus, Trash2, ShoppingBag, MessageCircle } from "lucide-react";
+import {
+  X,
+  Minus,
+  Plus,
+  Trash2,
+  ShoppingBag,
+  MessageCircle,
+} from "lucide-react";
 import { useCart } from "@/context/CartContext";
 
 export default function CartDrawer() {
@@ -89,10 +96,7 @@ export default function CartDrawer() {
                         <div className="flex items-center gap-2 mt-2">
                           <button
                             onClick={() =>
-                              updateQuantity(
-                                item.product.id,
-                                item.quantity - 1
-                              )
+                              updateQuantity(item.product.id, item.quantity - 1)
                             }
                             className="p-1 hover:bg-gray-200 rounded transition-colors"
                           >
@@ -103,10 +107,7 @@ export default function CartDrawer() {
                           </span>
                           <button
                             onClick={() =>
-                              updateQuantity(
-                                item.product.id,
-                                item.quantity + 1
-                              )
+                              updateQuantity(item.product.id, item.quantity + 1)
                             }
                             className="p-1 hover:bg-gray-200 rounded transition-colors"
                           >
@@ -136,7 +137,7 @@ export default function CartDrawer() {
                   </span>
                 </div>
                 <a
-                  href={`https://wa.me/94771234567?text=${generateWhatsAppMessage()}`}
+                  href={`https://wa.me/94759066754?text=${generateWhatsAppMessage()}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white py-3 px-6 rounded-xl font-medium transition-colors"

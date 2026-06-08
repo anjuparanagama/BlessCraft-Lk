@@ -77,13 +77,13 @@ export default function Footer() {
             <h4 className="font-semibold text-gray-800 mb-4">Contact Us</h4>
             <div className="space-y-3">
               <a
-                href="https://wa.me/94771234567"
+                href="https://wa.me/94759066754"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-gray-500 hover:text-green-600 text-sm transition-colors"
               >
                 <MessageCircle className="w-4 h-4" />
-                +94 77 123 4567
+                +94 75 90 66 754
               </a>
               <a
                 href="https://facebook.com"

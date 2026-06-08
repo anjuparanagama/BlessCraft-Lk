@@ -48,13 +48,19 @@ export default function ProductCard({
           <p className="text-maroon-800 font-semibold mt-1 text-sm sm:text-base">
             Rs. {product.price.toLocaleString()}
           </p>
-          <button
-            onClick={handleAddToCart}
-            className="mt-3 w-full flex items-center justify-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white py-2 px-4 rounded-lg text-sm font-medium transition-colors"
-          >
-            <ShoppingCart className="w-4 h-4" />
-            Add To Cart
-          </button>
+          {product.isAvailable ? (
+            <button
+              onClick={handleAddToCart}
+              className="mt-3 w-full flex items-center justify-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white py-2 px-4 rounded-lg text-sm font-medium transition-colors"
+            >
+              <ShoppingCart className="w-4 h-4 hidden sm:block" />
+              Add To Cart
+            </button>
+          ) : (
+            <p className="mt-3 w-full flex items-center justify-center gap-2 bg-gray-300 text-gray-600 py-2 px-4 rounded-lg text-sm font-medium">
+              Coming Soon
+            </p>
+          )}
         </div>
       </div>
     </motion.div>

@@ -60,11 +60,11 @@ export default function ProductModal({
             </button>
 
             <div className="grid sm:grid-cols-2 gap-0">
-              <div className="aspect-square overflow-hidden sm:rounded-l-2xl rounded-t-2xl sm:rounded-tr-none">
+              <div className="aspect-square overflow-hidden  rounded-t-2xl sm:rounded-tr-none">
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="w-full h-full object-cover"
+                  className="w-fit h-fit object-cover"
                 />
               </div>
               <div className="p-6 sm:p-8 flex flex-col justify-center">
@@ -105,14 +105,19 @@ export default function ProductModal({
                     </button>
                   </div>
                 </div>
-
-                <button
-                  onClick={handleAddToCart}
-                  className="mt-6 w-full flex items-center justify-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white py-3 px-6 rounded-xl font-medium transition-colors"
-                >
-                  <ShoppingCart className="w-5 h-5" />
-                  Add To Cart
-                </button>
+                {product.isAvailable ? (
+                  <button
+                    onClick={handleAddToCart}
+                    className="mt-6 w-full flex items-center justify-center gap-2 bg-maroon-800 hover:bg-maroon-900 text-white py-3 px-6 rounded-xl font-medium transition-colors"
+                  >
+                    <ShoppingCart className="w-5 h-5" />
+                    Add To Cart
+                  </button>
+                ) : (
+                  <p className="mt-6 w-full flex items-center justify-center gap-2 bg-gray-300 text-gray-600 py-3 px-6 rounded-xl font-medium">
+                    Coming Soon
+                  </p>
+                )}
               </div>
             </div>
           </motion.div>

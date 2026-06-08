@@ -10,7 +10,7 @@ const messages: { Icon: LucideIcon; text: string }[] = [
   },
   {
     Icon: MessageCircle,
-    text: "WhatsApp Orders Welcome +94 77 123 4567",
+    text: "WhatsApp Orders Welcome +94 75 90 66 754",
   },
 ];
 

@@ -9,6 +9,7 @@ export interface Product {
   depth?: string;
   description: string;
   featured: boolean;
+  isAvailable?: boolean;
 }
 
 export interface CartItem {
